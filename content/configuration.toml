@@ -7,7 +7,7 @@ baseUrl = "http://localhost:4321"
 [_.globalMeta]
 title = "devnguy"
 description = "Devin Nguyen's personal portfolio and blog."
-longDescription = "I'm a software engineer and neovim enthusiast, currently exploring game development."
+longDescription = "I'm a software engineer and neovim enthusiast, currently working as a designer and programmer on an unannounced game."
 cardImage = "https://devnguy.com/card-image.jpg"
 keywords = [
   "web development",
